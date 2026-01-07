@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AGENCY LANDING PAGE</title>
+    <link href="./output.css" rel="stylesheet" />
+    <link rel="stylesheet" href="popover.css" />
+  </head>
+  <body>
+    <header class="absolute top-0 left-0 right-0">
+      <nav class="flex justify-between p-4">
+        <a href="">
+          <img src="/images/logo.svg" alt="Sunnyside Logo" />
+        </a>
+
+        <!-- Mobile Navigation -->
+        <button popovertarget="mobile-menu">
+          <img src="/images/icon-hamburger.svg" alt="Hamburger Icon" />
+        </button>
+
+        <div popover id="mobile-menu" class="p-6">
+          <div class="flex justify-end">
+            <button
+              popovertargetaction="hide"
+              popovertarget="mobile-menu"
+              class="text-red-700"
+            >
+              x
+            </button>
+          </div>
+
+          <ul class="space-y-2 text-yellow-600">
+            <li>
+              <a href="">About</a>
+            </li>
+            <li>
+              <a href="">Services</a>
+            </li>
+            <li>
+              <a href="">Projects</a>
+            </li>
+            <li>
+              <a href="">Contact</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <ul class="hidden">
+          <li>
+            <a href="">About</a>
+          </li>
+          <li>
+            <a href="">Services</a>
+          </li>
+          <li>
+            <a href="">Projects</a>
+          </li>
+          <li>
+            <a href="">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <div
+        class="bg-[url('/images/image-headermobile.jpg')] bg-cover bg-center h-screen flex flex-col items-center justify-center gap-20"
+      >
+        <h1 class="text-center uppercase font-bold text-white text-5xl">
+          We are creatives
+        </h1>
+        <img src="/images/icon-arrow-down.svg" alt="Arrow Icon" />
+      </div>
+
+      <!-- Section 1-->
+
+      <div class="flex flex-col">
+        <div class="py-16 px-6 flex flex-col items-center gap-5">
+          <h2 class="font-bold text-3xl">Transform your brand</h2>
+          <p class="text-center text-gray-600">
+            We are a full-service creative agency specializing in helping brands
+            grow fast. Engage your clients through compelling visuals that do
+            most of the marketing for you
+          </p>
+          <a
+            href=""
+            class="font-bold relative after:absolute after:-left-1 after:-right-1 after:bottom-0.5 after:bg-amber-100 after:h-2.5 after:-z-10 after:rounded"
+            >LEARN MORE</a
+          >
+        </div>
+        <img src="/images/image-transformmobile.jpg" alt="" class="-order-1" />
+      </div>
+
+      <!-- Section 2 -->
+
+      <div class="flex flex-col">
+        <div class="py-16 px-6 flex flex-col items-center gap-5">
+          <h2 class="font-bold text-3xl text-center">
+            Stand out to the right audience
+          </h2>
+          <p class="text-center text-gray-600">
+            Using a collaborative formula of designers, researchers,
+            photographers, videographers, and copywriters, we’ll build and
+            extend your brand in digital places.
+          </p>
+          <a
+            href=""
+            class="font-bold relative after:absolute after:-left-1 after:-right-1 after:bottom-0.5 after:bg-pink-100 after:h-2.5 after:-z-10 after:rounded"
+            >LEARN MORE</a
+          >
+        </div>
+        <img src="/images/image-stand-outmobile.jpg" alt="" class="-order-1" />
+      </div>
+
+      <!-- Section 3 -->
+
+      <div
+        class="bg-[url('/images/image-graphic-designmobile.jpg')] bg-cover bg-center h-screen flex flex-col items-center justify-center"
+      >
+        <h2 class="mt-50 font-bold text-3xl text-emerald-800">
+          Graphic design
+        </h2>
+        <p class="mt-10 text-center text-emerald-800 font-normal">
+          Great design makes you memorable. We deliver artwork that underscores
+          your brand message and captures potential clients’ attention.
+        </p>
+      </div>
+
+      <!-- Section 4 -->
+
+      <div
+        class="bg-[url('/images/image-photographymobile.jpg')] bg-cover bg-center h-screen flex flex-col items-center justify-center"
+      >
+        <h2 class="mt-50 font-bold text-3xl text-gray-800">Photography</h2>
+        <p class="mt-10 text-center text-gray-800 font-normal">
+          Increase your credibility by getting the most stunning, high-quality
+          photos that improve your business image.
+        </p>
+      </div>
+
+      <!-- Section 5: Testimonials -->
+      <div>
+        <h2 class="text-center font-bold text-gray-500 text-3xl mt-8">
+          CLIENT TESTIMONIALS
+        </h2>
+        <!-- Emily -->
+        <div class="flex flex-col justify-center items-center gap-2 p-7">
+          <h3 class="order-3 text-xl font-bold">Emily R.</h3>
+          <p class="order-4 text-gray-500">Marketing Director</p>
+          <img
+            src="/images/image-emily.jpg"
+            alt="Image of Emily"
+            class="rounded-full order-1 w-20"
+          />
+          <p class="order-2 text-center">
+            We put our trust in Sunnyside and they delivered, making sure our
+            needs were met and deadlines were always hit.
+          </p>
+        </div>
+        <!-- Thomas -->
+        <div class="flex flex-col justify-center items-center gap-2 p-7">
+          <h3 class="order-3 text-xl font-bold">Thomas S.</h3>
+          <p class="order-4 text-gray-500">Chief Operating Officer</p>
+          <img
+            src="/images/image-thomas.jpg"
+            alt="Image of Thomas"
+            class="rounded-full order-1 w-20"
+          />
+          <p class="order-2 text-center">
+            Sunnyside’s enthusiasm coupled with their keen interest in our
+            brand’s success made it a satisfying and enjoyable experience.We put
+            our trust in Sunnyside and they delivered, making sure our needs
+            were met and deadlines were always hit.
+          </p>
+        </div>
+        <!-- Jennie -->
+        <div class="flex flex-col justify-center items-center gap-2 p-7">
+          <h3 class="order-3 text-xl font-bold">Jennie F.</h3>
+          <p class="order-4 text-gray-500">Business Owner</p>
+          <img
+            src="/images/image-jennie.jpg"
+            alt="Image of Jennie"
+            class="rounded-full order-1 w-20"
+          />
+          <p class="order-2 text-center">
+            Incredible end result! Our sales increased over 400% when we worked
+            with Sunnyside. Highly recommended!
+          </p>
+        </div>
+      </div>
+
+      <!-- Section 6 -->
+      <div class="grid grid-rows-2 grid-cols-2">
+        <img
+          src="/images/image-gallery-milkbottlesmobile.jpg"
+          alt=""
+          class="col-start-1 col-end-2 row-start-1 row-end-2"
+        />
+        <img
+          src="/images/image-gallery-conemobile.jpg"
+          alt=""
+          class="col-start-1 col-end-2 row-start-2 row-end-3"
+        />
+        <img
+          src="/images/image-gallery-orangemobile.jpg"
+          alt=""
+          class="col-start-2 col-end-3 row-start-1 row-end-2"
+        />
+        <img
+          src="/images/image-gallery-sugar-cubesmobile.jpg"
+          alt=""
+          class="col-start-2 col-end-3 row-start-2 row-end-3"
+        />
+      </div>
+    </main>
+
+    <!-- Footer -->
+
+    <footer
+      class="flex flex-col gap-5 justify-center items-center bg-teal-200 py-16"
+    >
+      <a href="">
+        <img src="/images/logo.svg" alt="Sunnyside Logo" class="my-4" />
+      </a>
+      <ul class="flex gap-7 text-teal-900">
+        <li>
+          <a href="">About</a>
+        </li>
+        <li>
+          <a href="">Services</a>
+        </li>
+        <li>
+          <a href="">Projects</a>
+        </li>
+      </ul>
+
+      <ul class="flex gap-6 my-10">
+        <li>
+          <img src="/images/icon-facebook.svg" alt="Facebook Logo" />
+        </li>
+        <li>
+          <img src="/images/icon-instagram.svg" alt="Instagram Logo" />
+        </li>
+        <li>
+          <img src="/images/icon-twitter.svg" alt="Twitter Logo" />
+        </li>
+        <li>
+          <img src="/images/icon-pinterest.svg" alt="Pinterest Logo" />
+        </li>
+      </ul>
+    </footer>
+  </body>
+</html>

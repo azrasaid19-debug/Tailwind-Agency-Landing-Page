@@ -1,0 +1,8 @@
+#mobile-menu:popover-open {
+  min-width: 200px;
+  position: fixed;
+  inset: unset;
+  right: 0;
+  top: 0;
+  background-color: #f8f5e7;
+}
